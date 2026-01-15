@@ -1,0 +1,146 @@
+/* zh-Hans */
+
+"nav.myBatteryPacks" = "我的电池包";
+"nav.history" = "历史记录";
+"nav.systemSettings" = "系统设置";
+
+"section.bluetooth" = "蓝牙";
+"label.status" = "状态";
+
+"scanning.inProgress" = "正在搜索附近电池包…";
+"scanning.stopped" = "已停止搜索";
+"button.startScan" = "开始蓝牙搜索";
+"button.stopScan" = "停止蓝牙搜索";
+
+"section.nearbyPacks" = "附近电池包";
+"empty.noPacksFound" = "未发现电池包";
+"overlay.connecting" = "正在连接…";
+
+"welcome.title" = "电池包管理";
+"menu.myPacks.title" = "我的电池包";
+"menu.myPacks.subtitle" = "通过蓝牙搜索附近电池包";
+"menu.history.title" = "历史记录";
+"menu.history.subtitle" = "本 APP 访问过的电池包";
+"menu.settings.title" = "系统设置";
+"menu.settings.subtitle" = "语言设置";
+"menu.exit.title" = "退出";
+"menu.exit.subtitle" = "退出";
+
+"alert.exit.title" = "退出";
+"alert.exit.ok" = "知道了";
+"alert.exit.message" = "iOS 应用通常不支持程序内主动退出，请手动返回主屏幕。";
+
+"empty.noHistory" = "暂无历史记录";
+"label.serialNumber" = "序列号";
+"label.lastConnected" = "上次连接";
+
+"section.language" = "语言";
+"section.about" = "关于";
+"label.version" = "版本";
+
+"tab.overview" = "概况";
+"tab.monitor" = "监控";
+"tab.health" = "健康";
+"tab.settings" = "设置";
+"button.disconnect" = "断开";
+
+"section.overview" = "概况";
+"label.connected" = "已连接";
+"value.yes" = "是";
+"value.no" = "否";
+"label.soc" = "电量";
+"label.temperature" = "温度";
+"label.bmsStatus" = "BMS 状态";
+"button.refreshData" = "刷新数据";
+
+"section.basicInfo" = "基本信息";
+"label.packName" = "电池包名称";
+"label.packModel" = "电池包型号";
+"label.packIdentifier" = "电池包标识符";
+"label.mac" = "MAC";
+
+"section.liveMonitor" = "实时监控";
+"label.liveVoltage" = "实时电压";
+"label.liveCurrent" = "实时电流";
+"button.refresh" = "刷新";
+"section.currentChart" = "电流趋势";
+"value.current.charging" = "充电";
+"value.current.discharging" = "放电";
+"value.current.idle" = "无充无放";
+"section.cellVoltages" = "单体电芯电压";
+"empty.noData" = "暂无数据";
+
+"section.healthInfo" = "健康信息";
+"label.cycleCount" = "循环次数";
+"label.capacity" = "容量";
+"label.overloadCount" = "过载次数";
+"label.deepDischargeCount" = "深度过放次数";
+"label.overloadPercent" = "过载百分比";
+"label.deepDischargePercent" = "深度放电百分比";
+
+"section.temperatureDistribution" = "电池温度分布";
+
+"section.pack" = "电池包";
+"field.packName" = "电池包名称";
+"note.packName" = "备注：点击修改名称";
+
+"section.deviceParameters" = "设备参数";
+"toggle.bluetoothLock" = "蓝牙锁定";
+"label.minDischargeVoltage" = "最低放电电压";
+"label.maxChargeCurrent" = "最大充电电流";
+"label.maxDischargeCurrent" = "最大放电电流";
+"label.maxDischargeTemp" = "最高放电温度";
+"label.maxChargeTemp" = "最高充电温度";
+"status.syncing" = "正在与设备同步…";
+"status.refreshing" = "刷新中";
+"button.readFromDevice" = "从设备读取";
+"button.writeToDevice" = "写入到设备";
+
+"msg.bluetooth.poweredOff" = "蓝牙已关闭，请在控制中心或系统设置中开启";
+"msg.bluetooth.unauthorized" = "蓝牙权限未授权：请到 设置 → 隐私与安全性 → 蓝牙 中允许本 App";
+"msg.bluetooth.unsupported" = "该设备不支持蓝牙";
+"msg.bluetooth.initializing" = "蓝牙初始化中，请稍后再试";
+"msg.bluetooth.abnormal" = "蓝牙状态异常，请稍后再试";
+
+"label.model.short" = "型号";
+"label.identifier.short" = "标识符";
+"label.serialNumber.short" = "SN";
+
+"value.unknown" = "未知";
+"value.unknownDevice" = "未知设备";
+
+"bluetooth.state.unknown" = "未知";
+"bluetooth.state.resetting" = "重置中";
+"bluetooth.state.unsupported" = "不支持";
+"bluetooth.state.unauthorized" = "未授权";
+"bluetooth.state.poweredOff" = "已关闭";
+"bluetooth.state.poweredOn" = "已开启";
+
+"msg.device.notNearby" = "设备不在附近（请先重新扫描）";
+"msg.connect.timeoutOrNotReady" = "连接超时或服务未就绪";
+"msg.service.config.notReady" = "配置服务未就绪（请先连接设备）";
+"msg.service.read.notReady" = "读取服务未就绪（请先连接设备）";
+
+"error.readBatteryDataFailed" = "读取电池数据失败：%@";
+"error.readConfigFailed" = "读取配置失败：%@";
+"error.writeConfigFailed" = "写入配置失败：%@";
+
+"bmsStatus.normal" = "正常";
+"bmsStatus.mode.charging" = "充电";
+"bmsStatus.mode.discharging" = "放电";
+"bmsStatus.mode.idle" = "无充无放";
+"bmsStatus.mode.reserved" = "未知模式";
+
+"bmsStatus.dischargeOverTemp" = "放电过温";
+"bmsStatus.deepOverDischarge" = "深度过放";
+"bmsStatus.lowVoltage" = "低电压";
+"bmsStatus.afeError" = "AFE 异常";
+"bmsStatus.cellDamage" = "电芯损坏";
+"bmsStatus.constantCurrentCharge" = "恒流充电";
+"bmsStatus.constantVoltageCharge" = "恒压充电";
+"bmsStatus.tempHighWait" = "温度过高等待";
+"bmsStatus.chargeCurrentAbnormal" = "充电电流异常";
+"bmsStatus.chargeEqualization" = "均衡中";
+"bmsStatus.largeVoltageDifference" = "压差过大";
+"bmsStatus.chargeComplete" = "充电完成";
+"bmsStatus.dischargeOverload" = "放电过载";

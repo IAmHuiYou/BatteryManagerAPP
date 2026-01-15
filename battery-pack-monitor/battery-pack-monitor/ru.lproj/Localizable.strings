@@ -1,0 +1,146 @@
+/* ru */
+
+"nav.myBatteryPacks" = "Мои аккумуляторные блоки";
+"nav.history" = "История";
+"nav.systemSettings" = "Системные настройки";
+
+"section.bluetooth" = "Bluetooth";
+"label.status" = "Статус";
+
+"scanning.inProgress" = "Поиск аккумуляторных блоков поблизости…";
+"scanning.stopped" = "Поиск остановлен";
+"button.startScan" = "Начать поиск";
+"button.stopScan" = "Остановить поиск";
+
+"section.nearbyPacks" = "Блоки поблизости";
+"empty.noPacksFound" = "Блоки не найдены";
+"overlay.connecting" = "Подключение…";
+
+"welcome.title" = "Монитор аккумуляторного блока";
+"menu.myPacks.title" = "Мои аккумуляторные блоки";
+"menu.myPacks.subtitle" = "Искать блоки поблизости по Bluetooth";
+"menu.history.title" = "История";
+"menu.history.subtitle" = "Блоки, которые открывались в этом приложении";
+"menu.settings.title" = "Системные настройки";
+"menu.settings.subtitle" = "Язык";
+"menu.exit.title" = "Выход";
+"menu.exit.subtitle" = "Выйти";
+
+"alert.exit.title" = "Выход";
+"alert.exit.ok" = "ОК";
+"alert.exit.message" = "Приложения iOS обычно не поддерживают программный выход. Вернитесь на Домашний экран.";
+
+"empty.noHistory" = "История пока пуста";
+"label.serialNumber" = "Серийный номер";
+"label.lastConnected" = "Последнее подключение";
+
+"section.language" = "Язык";
+"section.about" = "О приложении";
+"label.version" = "Версия";
+
+"tab.overview" = "Обзор";
+"tab.monitor" = "Мониторинг";
+"tab.health" = "Состояние";
+"tab.settings" = "Настройки";
+"button.disconnect" = "Отключиться";
+
+"section.overview" = "Обзор";
+"label.connected" = "Подключено";
+"value.yes" = "Да";
+"value.no" = "Нет";
+"label.soc" = "Заряд";
+"label.temperature" = "Температура";
+"label.bmsStatus" = "Статус BMS";
+"button.refreshData" = "Обновить";
+
+"section.basicInfo" = "Основная информация";
+"label.packName" = "Название";
+"label.packModel" = "Модель";
+"label.packIdentifier" = "Идентификатор";
+"label.mac" = "MAC";
+
+"section.liveMonitor" = "В реальном времени";
+"label.liveVoltage" = "Напряжение";
+"label.liveCurrent" = "Ток";
+"button.refresh" = "Обновить";
+"section.currentChart" = "График тока";
+"value.current.charging" = "Зарядка";
+"value.current.discharging" = "Разряд";
+"value.current.idle" = "Ожидание";
+"section.cellVoltages" = "Напряжения ячеек";
+"empty.noData" = "Нет данных";
+
+"section.healthInfo" = "Информация о состоянии";
+"label.cycleCount" = "Количество циклов";
+"label.capacity" = "Ёмкость";
+"label.overloadCount" = "Количество перегрузок";
+"label.deepDischargeCount" = "Количество глубоких разрядов";
+"label.overloadPercent" = "Процент перегрузок";
+"label.deepDischargePercent" = "Процент глубокого разряда";
+
+"section.temperatureDistribution" = "Распределение температуры";
+
+"section.pack" = "Блок";
+"field.packName" = "Название блока";
+"note.packName" = "Примечание: нажмите, чтобы изменить название.";
+
+"section.deviceParameters" = "Параметры устройства";
+"toggle.bluetoothLock" = "Блокировка Bluetooth";
+"label.minDischargeVoltage" = "Мин. напряжение разряда";
+"label.maxChargeCurrent" = "Макс. ток заряда";
+"label.maxDischargeCurrent" = "Макс. ток разряда";
+"label.maxDischargeTemp" = "Макс. температура разряда";
+"label.maxChargeTemp" = "Макс. температура заряда";
+"status.syncing" = "Синхронизация с устройством…";
+"status.refreshing" = "Обновление…";
+"button.readFromDevice" = "Считать с устройства";
+"button.writeToDevice" = "Записать в устройство";
+
+"msg.bluetooth.poweredOff" = "Bluetooth выключен. Включите его в Пункте управления или Настройках.";
+"msg.bluetooth.unauthorized" = "Доступ к Bluetooth запрещён. Откройте Настройки → Конфиденциальность и безопасность → Bluetooth и разрешите этому приложению.";
+"msg.bluetooth.unsupported" = "Это устройство не поддерживает Bluetooth.";
+"msg.bluetooth.initializing" = "Bluetooth инициализируется. Попробуйте ещё раз чуть позже.";
+"msg.bluetooth.abnormal" = "Состояние Bluetooth некорректно. Попробуйте ещё раз чуть позже.";
+
+"label.model.short" = "Модель";
+"label.identifier.short" = "ID";
+"label.serialNumber.short" = "SN";
+
+"value.unknown" = "Неизвестно";
+"value.unknownDevice" = "Неизвестное устройство";
+
+"bluetooth.state.unknown" = "Неизвестно";
+"bluetooth.state.resetting" = "Сброс";
+"bluetooth.state.unsupported" = "Не поддерживается";
+"bluetooth.state.unauthorized" = "Нет доступа";
+"bluetooth.state.poweredOff" = "Выключен";
+"bluetooth.state.poweredOn" = "Включен";
+
+"msg.device.notNearby" = "Устройство не поблизости (выполните поиск снова).";
+"msg.connect.timeoutOrNotReady" = "Тайм-аут подключения или службы не готовы.";
+"msg.service.config.notReady" = "Служба конфигурации не готова (сначала подключитесь к устройству).";
+"msg.service.read.notReady" = "Служба чтения не готова (сначала подключитесь к устройству).";
+
+"error.readBatteryDataFailed" = "Не удалось считать данные батареи: %@";
+"error.readConfigFailed" = "Не удалось считать конфигурацию: %@";
+"error.writeConfigFailed" = "Не удалось записать конфигурацию: %@";
+
+"bmsStatus.normal" = "Норма";
+"bmsStatus.mode.charging" = "Зарядка";
+"bmsStatus.mode.discharging" = "Разряд";
+"bmsStatus.mode.idle" = "Ожидание";
+"bmsStatus.mode.reserved" = "Неизвестный режим";
+
+"bmsStatus.dischargeOverTemp" = "Перегрев при разряде";
+"bmsStatus.deepOverDischarge" = "Глубокий переразряд";
+"bmsStatus.lowVoltage" = "Низкое напряжение";
+"bmsStatus.afeError" = "Ошибка AFE";
+"bmsStatus.cellDamage" = "Повреждение ячейки";
+"bmsStatus.constantCurrentCharge" = "Заряд постоянным током";
+"bmsStatus.constantVoltageCharge" = "Заряд постоянным напряжением";
+"bmsStatus.tempHighWait" = "Ожидание: высокая температура";
+"bmsStatus.chargeCurrentAbnormal" = "Аномальный ток заряда";
+"bmsStatus.chargeEqualization" = "Балансировка";
+"bmsStatus.largeVoltageDifference" = "Большая разница напряжений";
+"bmsStatus.chargeComplete" = "Заряд завершён";
+"bmsStatus.dischargeOverload" = "Перегрузка при разряде";

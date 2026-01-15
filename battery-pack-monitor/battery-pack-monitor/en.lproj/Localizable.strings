@@ -1,0 +1,146 @@
+/* en */
+
+"nav.myBatteryPacks" = "My Battery Packs";
+"nav.history" = "History";
+"nav.systemSettings" = "System Settings";
+
+"section.bluetooth" = "Bluetooth";
+"label.status" = "Status";
+
+"scanning.inProgress" = "Scanning for nearby packs…";
+"scanning.stopped" = "Scan stopped";
+"button.startScan" = "Start scan";
+"button.stopScan" = "Stop scan";
+
+"section.nearbyPacks" = "Nearby Packs";
+"empty.noPacksFound" = "No packs found";
+"overlay.connecting" = "Connecting…";
+
+"welcome.title" = "Battery Pack Monitor";
+"menu.myPacks.title" = "My Battery Packs";
+"menu.myPacks.subtitle" = "Scan nearby packs via Bluetooth";
+"menu.history.title" = "History";
+"menu.history.subtitle" = "Packs visited by this app";
+"menu.settings.title" = "System Settings";
+"menu.settings.subtitle" = "Language";
+"menu.exit.title" = "Exit";
+"menu.exit.subtitle" = "Exit";
+
+"alert.exit.title" = "Exit";
+"alert.exit.ok" = "OK";
+"alert.exit.message" = "iOS apps typically don't support exiting programmatically. Please return to the Home Screen.";
+
+"empty.noHistory" = "No history yet";
+"label.serialNumber" = "Serial Number";
+"label.lastConnected" = "Last connected";
+
+"section.language" = "Language";
+"section.about" = "About";
+"label.version" = "Version";
+
+"tab.overview" = "Overview";
+"tab.monitor" = "Monitor";
+"tab.health" = "Health";
+"tab.settings" = "Settings";
+"button.disconnect" = "Disconnect";
+
+"section.overview" = "Overview";
+"label.connected" = "Connected";
+"value.yes" = "Yes";
+"value.no" = "No";
+"label.soc" = "SoC";
+"label.temperature" = "Temperature";
+"label.bmsStatus" = "BMS Status";
+"button.refreshData" = "Refresh";
+
+"section.basicInfo" = "Basic Info";
+"label.packName" = "Name";
+"label.packModel" = "Model";
+"label.packIdentifier" = "Identifier";
+"label.mac" = "MAC";
+
+"section.liveMonitor" = "Live";
+"label.liveVoltage" = "Voltage";
+"label.liveCurrent" = "Current";
+"button.refresh" = "Refresh";
+"section.currentChart" = "Current Trend";
+"value.current.charging" = "Charging";
+"value.current.discharging" = "Discharging";
+"value.current.idle" = "Idle";
+"section.cellVoltages" = "Cell Voltages";
+"empty.noData" = "No data";
+
+"section.healthInfo" = "Health Info";
+"label.cycleCount" = "Cycle Count";
+"label.capacity" = "Capacity";
+"label.overloadCount" = "Overload Count";
+"label.deepDischargeCount" = "Deep Discharge Count";
+"label.overloadPercent" = "Overload percent";
+"label.deepDischargePercent" = "Deep discharge percent";
+
+"section.temperatureDistribution" = "Temperature distribution";
+
+"section.pack" = "Pack";
+"field.packName" = "Pack name";
+"note.packName" = "Note: Tap to edit the name.";
+
+"section.deviceParameters" = "Device Parameters";
+"toggle.bluetoothLock" = "Bluetooth Lock";
+"label.minDischargeVoltage" = "Min Discharge Voltage";
+"label.maxChargeCurrent" = "Max Charge Current";
+"label.maxDischargeCurrent" = "Max Discharge Current";
+"label.maxDischargeTemp" = "Max Discharge Temp";
+"label.maxChargeTemp" = "Max Charge Temp";
+"status.syncing" = "Syncing with device…";
+"status.refreshing" = "Refreshing…";
+"button.readFromDevice" = "Read from device";
+"button.writeToDevice" = "Write to device";
+
+"msg.bluetooth.poweredOff" = "Bluetooth is off. Enable it in Control Center or Settings.";
+"msg.bluetooth.unauthorized" = "Bluetooth permission denied. Go to Settings → Privacy & Security → Bluetooth and allow this app.";
+"msg.bluetooth.unsupported" = "This device doesn't support Bluetooth.";
+"msg.bluetooth.initializing" = "Bluetooth is initializing. Please try again shortly.";
+"msg.bluetooth.abnormal" = "Bluetooth state is abnormal. Please try again shortly.";
+
+"label.model.short" = "Model";
+"label.identifier.short" = "Identifier";
+"label.serialNumber.short" = "SN";
+
+"value.unknown" = "Unknown";
+"value.unknownDevice" = "Unknown device";
+
+"bluetooth.state.unknown" = "Unknown";
+"bluetooth.state.resetting" = "Resetting";
+"bluetooth.state.unsupported" = "Unsupported";
+"bluetooth.state.unauthorized" = "Unauthorized";
+"bluetooth.state.poweredOff" = "Off";
+"bluetooth.state.poweredOn" = "On";
+
+"msg.device.notNearby" = "Device is not nearby. Please scan again.";
+"msg.connect.timeoutOrNotReady" = "Connection timed out or services are not ready.";
+"msg.service.config.notReady" = "Config service is not ready (connect to a device first).";
+"msg.service.read.notReady" = "Read service is not ready (connect to a device first).";
+
+"error.readBatteryDataFailed" = "Failed to read battery data: %@";
+"error.readConfigFailed" = "Failed to read config: %@";
+"error.writeConfigFailed" = "Failed to write config: %@";
+
+"bmsStatus.normal" = "Normal";
+"bmsStatus.mode.charging" = "Charging";
+"bmsStatus.mode.discharging" = "Discharging";
+"bmsStatus.mode.idle" = "Idle";
+"bmsStatus.mode.reserved" = "Reserved";
+
+"bmsStatus.dischargeOverTemp" = "Discharge over-temperature";
+"bmsStatus.deepOverDischarge" = "Deep over-discharge";
+"bmsStatus.lowVoltage" = "Low voltage";
+"bmsStatus.afeError" = "AFE error";
+"bmsStatus.cellDamage" = "Cell damage";
+"bmsStatus.constantCurrentCharge" = "Constant-current charge";
+"bmsStatus.constantVoltageCharge" = "Constant-voltage charge";
+"bmsStatus.tempHighWait" = "High temperature wait";
+"bmsStatus.chargeCurrentAbnormal" = "Charge current abnormal";
+"bmsStatus.chargeEqualization" = "Balancing";
+"bmsStatus.largeVoltageDifference" = "Large voltage difference";
+"bmsStatus.chargeComplete" = "Charge complete";
+"bmsStatus.dischargeOverload" = "Discharge overload";
